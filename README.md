@@ -8,7 +8,7 @@
 2. Project Folder-টি Download করো।
 3. ZIP File হলে Extract করে নাও।
 
-📁 **Project Folder:** [Google Drive Link এখানে দাও]
+📁 **Project Folder:** [[Google Drive Link এখানে দাও](https://drive.google.com/drive/folders/1SjL0XDZsrwEoHuewXRMoVLM8uJY48ljP?usp=sharing)]
 
 ### Step 2: GitHub Repository তৈরি
 
