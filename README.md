@@ -1,4 +1,4 @@
-# 🤖 Word Smart Telegram Bot – Setup Guide
+# Word Smart-I Telegram Bot – Setup Guide
 
 এই গাইড অনুসরণ করে খুব সহজেই নিজের Telegram Account-এ **Word Smart Bot** সেটআপ করতে পারবে।
 
